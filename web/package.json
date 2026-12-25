@@ -1,0 +1,35 @@
+{
+  "name": "coup-web",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "setup-db": "node --env-file=.env.neon scripts/setup-db.ts",
+    "stats": "node --env-file=.env.neon scripts/stats.ts"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
